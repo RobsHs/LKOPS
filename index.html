@@ -3,11 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fitur Pesan</title>
+    <title>Halaman Utama</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header>
+        <h1 id="judulUtama">Halaman Awal</h1>
+        <nav>
+            <a href="#">Beranda</a> |
+            <a href="#">Profil</a> |
+            <a href="#">Kontak</a>
+        </nav>
+    </header>
+
     <main>
+        <section>
+            <div class="kartu-profil">
+                <h3>Kartu Profil</h3>
+                <p>Nama: Siswa RPL</p>
+                <p>Kelas: XI RPL</p>
+            </div>
+        </section>
+
         <section>
             <article id="kotak-pesan">
                 <p id="pesanStatus">Sedang Memuat...</p>
@@ -15,7 +32,12 @@
         </section>
     </main>
 
+    <footer>
+        <p>Footer Halaman</p>
+    </footer>
+
     <script>
+        document.getElementById("judulUtama").innerText = "Selamat Datang Siswa";
         document.getElementById("pesanStatus").innerText = "Data Berhasil Disimpan";
     </script>
 </body>
